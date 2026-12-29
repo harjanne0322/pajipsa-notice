@@ -1,6 +1,6 @@
 {
   "notice": {
-    "enabled": false,
+    "enabled": true,
     "title": "테스트",
     "message": "1\n2\n\n3"
   },
@@ -45,5 +45,12 @@
     "adminDownloadUrl": "https://pajipsa.reptipass.kr/downloads/pajipsa-admin-beta-1.05.apk",
     "releaseNotes": ""
   },
-  "noticeHistory": []
+  "noticeHistory": [
+    {
+      "id": "notice_1798578988858",
+      "title": "테스트",
+      "message": "1\n2\n\n3",
+      "publishedAt": "2026-12-29T21:16:28.858Z"
+    }
+  ]
 }
