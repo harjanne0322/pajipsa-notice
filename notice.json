@@ -1,8 +1,8 @@
 {
   "notice": {
     "enabled": false,
-    "title": "",
-    "message": ""
+    "title": "테스트",
+    "message": "1\n2\n\n3"
   },
   "bannerTop": [
     {
@@ -44,5 +44,6 @@
     "downloadUrl": "https://pajipsa.reptipass.kr/downloads/pajipsa-beta-1.05.apk",
     "adminDownloadUrl": "https://pajipsa.reptipass.kr/downloads/pajipsa-admin-beta-1.05.apk",
     "releaseNotes": ""
-  }
+  },
+  "noticeHistory": []
 }
