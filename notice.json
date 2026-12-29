@@ -1,6 +1,6 @@
 {
   "notice": {
-    "enabled": true,
+    "enabled": false,
     "title": "테스트",
     "message": "1\n2\n\n3"
   },
