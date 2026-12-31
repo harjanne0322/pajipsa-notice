@@ -5,10 +5,10 @@
     "message": "1\n2\n\n3"
   },
   "appUpdate": {
-    "latestVersion": "1.0.7+1",
-    "buildId": "20261231132317",
-    "downloadUrl": "https://pajipsa.reptipass.kr/downloads/pajipsa-beta-1.071.apk",
-    "adminDownloadUrl": "https://pajipsa.reptipass.kr/downloads/pajipsa-admin-beta-1.071.apk",
+    "latestVersion": "1.072",
+    "buildId": "20261231142848",
+    "downloadUrl": "https://pajipsa.reptipass.kr/downloads/pajipsa-beta-1.072.apk",
+    "adminDownloadUrl": "https://pajipsa.reptipass.kr/downloads/pajipsa-admin-beta-1.072.apk",
     "releaseNotes": ""
   },
   "noticeHistory": [],
